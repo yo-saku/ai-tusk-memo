@@ -1,6 +1,6 @@
 {
   "name": "frontend",
-  "runArgs": ["--name", "ai-task-memo-frontend"],
+  "runArgs": ["--name", "ai-task-memo-frontend", "--network", "ai-task-memo-network"],
   "image": "mcr.microsoft.com/devcontainers/typescript-node:22",
   "workspaceMount": "source=${localWorkspaceFolder},target=/workspace,type=bind,consistency=cached",
   "workspaceFolder": "/workspace",
