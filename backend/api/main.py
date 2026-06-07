@@ -1,8 +1,9 @@
 from fastapi import FastAPI
 
+from api.router import memos
+
+
 app = FastAPI()
 
-
-@app.get("/")
-async def root():
-    return {"message": "Hello World"}
+# ルーターを読み込む
+app.include_router(memos.router)
