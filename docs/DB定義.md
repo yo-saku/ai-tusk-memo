@@ -41,6 +41,7 @@ erDiagram
 | --- | --- | --- | :---: | :---: | :---: | :---: | --- | --- | --- |
 | id | ID | integer | ✓ | - | ✓ | - | AUTO_INCREMENT | - | - |
 | dir_id | 所属ディレクトリID | integer | - | ✓ | ✓ | - | - | - | - |
+| title | タイトル | text | - | - | - | - | - | - | - |
 | content | メモ内容 | text | - | - | - | - | - | - | - |
 
 ### dirs
