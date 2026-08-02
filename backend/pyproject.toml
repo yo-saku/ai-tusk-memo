@@ -8,6 +8,8 @@ dependencies = [
     "uvicorn[standard]>=0.32.0",
     "psycopg2-binary>=2.9.0",
     "sqlalchemy>=2.0.0",
+    "sqlmodel>=0.0.38",
+    "alembic>=1.18.4",
 ]
 
 [tool.uv]
