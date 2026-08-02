@@ -14,6 +14,7 @@ class Memo(SQLModel, table=True):
 
     id: int | None = Field(default=None, primary_key=True)
     dir_id: int = Field(foreign_key="dirs.id")
+    title: str
     content: str | None = None
 
     dir: "Dir" = Relationship(back_populates="memos")
